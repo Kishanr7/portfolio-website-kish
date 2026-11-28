@@ -19,6 +19,11 @@ const Header = styled.header`
   }
 
   .brand {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
     padding: 7px 1px 5px;
     border-bottom: 3px solid var(--amber-300);
     color: var(--cream-50);
@@ -119,9 +124,9 @@ const Header = styled.header`
       inset: var(--header-height) 0 auto;
       display: grid;
       width: 100%;
-      gap: 22px;
+      gap: 6px;
       margin: 0;
-      padding: 32px 20px 38px;
+      padding: 24px 20px 30px;
       border: 0;
       border-bottom: 1px solid var(--border-strong);
       background: var(--surface-card-strong);
@@ -138,11 +143,13 @@ const Header = styled.header`
       width: min(100%, 420px);
       margin-inline: auto;
       color: var(--cream-100);
+      padding: 10px 0;
       font-size: 26px;
       line-height: 1;
     }
 
     .mobile-panel .resume {
+      padding: 14px 0;
       color: var(--amber-300);
       font-size: 16px;
     }

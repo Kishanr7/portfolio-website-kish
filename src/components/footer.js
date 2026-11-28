@@ -16,7 +16,7 @@ const StyledFooter = styled.footer`
   p {
     margin: 0;
     color: var(--sage-400);
-    font-size: 12px;
+    font-size: 14px;
   }
 
   ul {
@@ -30,7 +30,20 @@ const StyledFooter = styled.footer`
 
   a {
     color: var(--sage-300);
-    font-size: 12px;
+    font-size: 14px;
+  }
+
+  ul a {
+    display: inline-block;
+    min-width: 44px;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  p a {
+    font-size: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
   a:hover {
     color: var(--mint-300);
@@ -47,7 +60,12 @@ const StyledFooter = styled.footer`
 const Footer = () => (
   <StyledFooter>
     <div className="container inner">
-      <p>Designed and built by Kishan Rekhadia · Surat, India</p>
+      <p>
+        Built by Kishan Rekhadia · Surat, India · Based on{' '}
+        <a href="https://github.com/bchiang7/v4" target="_blank" rel="noopener noreferrer">
+          Brittany Chiang’s v4 template
+        </a>
+      </p>
       <ul aria-label="Contact and social links">
         {socialMedia.map(({ name, url }) => (
           <li key={name}>

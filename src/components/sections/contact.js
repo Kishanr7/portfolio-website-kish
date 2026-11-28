@@ -36,6 +36,7 @@ const ContactSection = styled.section`
     min-width: 220px;
   }
   .linkedin {
+    padding: 12px 0;
     color: var(--contrast-text);
     font-size: 13px;
     text-align: center;

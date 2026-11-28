@@ -79,6 +79,8 @@ const ExperienceSection = styled.section`
   }
 
   .company {
+    display: inline-block;
+    padding: 10px 0;
     color: var(--mint-300);
     font-size: 15px;
     font-weight: 600;
