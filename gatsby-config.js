@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Kishan Rekhadia | Senior Consultant, Data Engineering',
     description:
-      'Senior Consultant in Data Engineering building AWS financial-data platforms, migration pipelines, reconciliation tooling and cloud automation.',
+      'Senior Consultant in Data Engineering building AWS data platforms. Maker of 3 a.m. Incident, a daily SQL mystery game, and goldcheck, which proves when AI-written SQL is wrong.',
     siteUrl: 'https://kish7.netlify.app',
     image: '/kishan-rekhadia-og.png',
     twitterUsername: '@kish07_',

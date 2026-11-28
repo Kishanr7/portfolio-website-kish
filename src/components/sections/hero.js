@@ -40,6 +40,55 @@ const HeroSection = styled.section`
     font-size: 15px;
   }
 
+  .news {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+    max-width: 100%;
+    min-height: 44px;
+    margin-bottom: 28px;
+    padding: 8px 16px 7px 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface-card);
+    color: var(--sage-300);
+    font-size: 15px;
+    line-height: 1.3;
+    transition: border-color var(--transition), box-shadow var(--transition);
+  }
+
+  .news:hover,
+  .news:focus-visible {
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .news .label {
+    padding: 4px 9px 3px;
+    border-radius: 999px;
+    background: var(--amber-300);
+    color: var(--button-text);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .news strong {
+    color: var(--cream-50);
+  }
+
+  .news .arrow {
+    display: inline-block;
+    color: var(--mint-300);
+    transition: transform var(--transition);
+  }
+
+  .news:hover .arrow {
+    transform: translateX(3px);
+  }
+
   .profile-card {
     position: relative;
     padding: 8px 0 8px 28px;
@@ -140,6 +189,9 @@ const HeroSection = styled.section`
   }
 
   @media (max-width: 520px) {
+    .news {
+      font-size: 14px;
+    }
     h1 {
       font-size: clamp(40px, 12vw, 52px);
     }
@@ -164,16 +216,26 @@ const Hero = () => (
   <HeroSection aria-labelledby="hero-title">
     <div className="container grid">
       <div>
+        <a className="news" href="#projects">
+          <span className="label">New</span>
+          <span>
+            <strong>3 a.m. Incident</strong>, a daily SQL mystery{' '}game
+            <span className="arrow" aria-hidden="true">
+              {' '}→
+            </span>
+          </span>
+        </a>
         <p className="eyebrow">Kishan Rekhadia · Senior Consultant, Data Engineering</p>
         <h1 id="hero-title">I build reliable data platforms on AWS.</h1>
         <p className="intro">
           I’m a Senior Consultant at Deloitte with 5+ years in data engineering. Most of my work
           starts with a difficult migration or reliability problem and ends with a platform the team
-          can run with confidence. I stay hands-on with Python, SQL and PySpark.
+          can run with confidence. I stay hands-on with Python, SQL and PySpark, and in my own time
+          I build open-source tools for catching data that is quietly wrong.
         </p>
         <div className="actions">
-          <a className="button" href="#work">
-            See selected work ↓
+          <a className="button" href="#projects">
+            See recent projects ↓
           </a>
           <a
             className="button secondary"

@@ -18,12 +18,16 @@ module.exports = {
 
   navLinks: [
     {
+      name: 'Projects',
+      url: '/#projects',
+    },
+    {
       name: 'Experience',
       url: '/#experience',
     },
     {
-      name: 'Work',
-      url: '/#work',
+      name: 'Writing',
+      url: '/#writing',
     },
     {
       name: 'Contact',

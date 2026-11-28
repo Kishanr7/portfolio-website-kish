@@ -1,13 +1,15 @@
 import React from 'react';
-import { Contact, Featured, Hero, Jobs, Layout, Skills } from '@components';
+import { Contact, Featured, Hero, Jobs, Layout, Projects, Skills, Writing } from '@components';
 
 const IndexPage = () => (
   <Layout>
     <Hero />
+    <Projects />
     <Jobs />
     <Featured />
-    <Contact />
+    <Writing />
     <Skills />
+    <Contact />
   </Layout>
 );
 
