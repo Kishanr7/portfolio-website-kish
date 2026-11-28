@@ -1,0 +1,116 @@
+\documentclass{resume}
+
+\usepackage[left=0.55in,top=0.45in,right=0.55in,bottom=0.45in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{needspace}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\raggedbottom
+
+\name{Kishan Rekhadia}
+\address{Surat, India $|$ +91 9898054700 $|$ \href{mailto:kishanrekhadia79@gmail.com}{kishanrekhadia79@gmail.com}}
+\address{\href{https://www.linkedin.com/in/kishan-rekhadia-757b69126/}{linkedin.com/in/kishan-rekhadia-757b69126} $|$ \href{https://kish7.netlify.app/}{kish7.netlify.app} $|$ \href{https://github.com/Kishanr7}{github.com/Kishanr7}}
+
+\begin{document}
+
+\begin{rSection}{Professional Summary}
+\begin{itemize}
+  \setlength{\itemsep}{-1pt}
+  \item Senior Consultant in Data Engineering with 5+ years of experience building AWS data platforms for financial-services programs.
+  \item Project senior lead across ETL, reporting, analytics, and infrastructure, with hands-on architecture and implementation using Python, SQL, and PySpark.
+  \item Delivered 40+ TB migrations, reduced AWS Glue runtime by 70\%, lowered storage costs by 65\%, and made reconciliation 90 times faster.
+\end{itemize}
+\end{rSection}
+
+\begin{rSection}{Professional Experience}
+
+% Each \needspace keeps a role's heading and bullets together on one page.
+\needspace{15\baselineskip}
+\textbf{Senior Consultant - Data Engineering} \hfill Jun 2026 - Present\\
+Deloitte \hfill \textit{Pune, India}
+\begin{itemize}
+  \itemsep -1pt
+  \item Serve as project senior lead across ETL, reporting, analytics, and infrastructure for financial-services data programs, setting technical direction and coordinating delivery across workstreams.
+  \item Designed an event-driven AWS data platform spanning ingestion, bronze/silver processing, analytics and model-refresh triggers, with audit and monitoring controls across stages.
+  \item Re-engineered AWS Glue and PySpark workloads, reducing measured runtime by 70\%.
+  \item Reworked SCD transformation logic to correct how historical changes were recorded in financial data.
+  \item Designed archival and manual data-capture frameworks for long-term retention and source-system gaps in downstream analytics.
+  \item Established daily priorities and blocker reviews that helped the team deliver 30 use cases within the agreed timeline.
+  \item Contributed technical RFP responses and on-site infrastructure assessments for cloud migration and modernization.
+\end{itemize}
+
+\needspace{8\baselineskip}
+\textbf{Consultant - Data Engineering} \hfill Oct 2023 - May 2026\\
+Deloitte \hfill \textit{Pune, India}
+\begin{itemize}
+  \itemsep -1pt
+  \item Designed full-load and incremental pipelines that moved 10+ TB from Oracle and 30 TB from a SAS warehouse to Amazon S3 in Parquet format, reducing the storage bill by 65\%.
+  \item Built deterministic PII-masking pipelines in AWS Glue and PySpark, preserving referential integrity and enforcing role-based access through AWS Lake Formation.
+  \item Developed metadata-driven reconciliation across Oracle, Amazon S3, Amazon RDS, and Redshift using Aurora PostgreSQL rules and consolidated validation outputs.
+  \item Orchestrated ingestion, masking, and reconciliation with AWS Step Functions, Lambda, Glue, and SNS, including dependency handling and automated alerts.
+  \item Supported risk, finance, and data-mart modernization through architecture assessment, data modeling, and evaluation of ETL and integration tools.
+\end{itemize}
+
+\needspace{14\baselineskip}
+\textbf{Data Engineer} \hfill Jun 2021 - Sep 2023\\
+Infosys Ltd. \hfill \textit{Pune, India}
+\begin{itemize}
+  \itemsep -1pt
+  \item Modernized a reporting data-lake and analytics platform for a US financial-services program, migrating legacy data sources into AWS.
+  \item Built Python ingestion and transformation services across EC2, Lambda, and S3, with batch orchestration in Amazon MWAA and Airflow.
+  \item Developed production Airflow DAGs with deployment support, data-quality checks, and failure alerting.
+  \item Automated same-account and cross-account Amazon QuickSight asset migration using reusable Python and Boto3 tooling.
+  \item Built Python and SQL reconciliation tooling for schema and row-level validation, achieving a measured \(90\times\) speedup over the previous validation process.
+\end{itemize}
+
+\end{rSection}
+
+% Dec 2026: "Independent Project" became "Projects", with the two open-source projects added first.
+\begin{rSection}{Projects}
+\needspace{6\baselineskip}
+\textbf{3 a.m. Incident - Daily SQL Mystery Game} \hfill Nov 2026 - Present\\
+\href{https://3am-incident-kish.netlify.app}{3am-incident-kish.netlify.app} $|$ \href{https://github.com/Kishanr7/3am-incident}{github.com/Kishanr7/3am-incident} \hfill \textit{Open source}
+\begin{itemize}
+  \itemsep -1pt
+  \item Built a browser game where players debug real data-pipeline failures with SQL, running SQLite in WebAssembly as an offline web app with 10 seeded case types and three difficulty levels.
+  \item Added self-tests across 1,100+ generated cases and cross-browser play-through tests; shipped v0.1 to v1.9.3 with a changelog.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{goldcheck - SQL Counterexample Finder} \hfill Nov 2026\\
+\href{https://github.com/Kishanr7/goldcheck}{github.com/Kishanr7/goldcheck} \hfill \textit{Open source}
+\begin{itemize}
+  \itemsep -1pt
+  \item Built a Python tool that shrinks a database to the 2-3 real rows proving AI-written SQL wrong and names the clause at fault; shrank 100 of 100 sampled BIRD benchmark errors to 10 rows or fewer.
+\end{itemize}
+
+\needspace{5\baselineskip}
+\textbf{AWS Cloud Migration - Client Website} \hfill Sep 2025 - Oct 2025\\
+Independent / Freelance \hfill \textit{Remote}
+\begin{itemize}
+  \itemsep -1pt
+  \item Migrated a production website from Heroku to AWS, containerizing frontend, backend, and database services with Docker and deploying versioned images through Amazon ECR and Lightsail.
+  \item Reduced hosting costs by 50\%, configured Route 53 for the domain cutover, and automated database and SSL certificate backups.
+\end{itemize}
+\end{rSection}
+
+% Dec 2026: certifications as labelled lines, in the same style as Technical Skills, so the resume stays on two pages.
+\begin{rSection}{Certifications \& Achievements}
+\textbf{AWS Certified:} \href{https://www.credly.com/badges/c247b91a-5eeb-4602-be56-705c36d7528f/public_url}{Solutions Architect - Professional}, \href{https://www.credly.com/badges/a261734c-b9c4-4150-b40e-627d5b3ba954/public_url}{Data Engineer - Associate}, \href{https://www.credly.com/badges/8064a9f4-6f01-413e-9f07-03a382be710d/public_url}{Developer - Associate}, \href{https://www.credly.com/badges/5f299f38-f166-459b-b517-66a484e77916/public_url}{SysOps Administrator - Associate} \\
+\textbf{Microsoft Certified:} \href{https://www.credly.com/badges/0f759c64-d35e-4d97-80c1-23dd92c1cb6f/public_url}{Azure Data Fundamentals}, \href{https://www.credly.com/badges/0f202949-bf61-498f-9959-929e146c393c/public_url}{Azure Fundamentals}, \href{https://learn.microsoft.com/api/credentials/share/en-us/KishanRekhadia-0374/1B37AB92E0452D05?sharingId=F73383977B0BC4B3}{Azure AI Fundamentals} \\
+\textbf{Award:} Deloitte President Bonus, 2026
+\end{rSection}
+
+\begin{rSection}{Technical Skills}
+\textbf{Languages \& Processing:} Python, SQL, PySpark, Apache Spark, Shell Scripting \\
+\textbf{AWS \& Data Platforms:} AWS Glue, Amazon S3, Redshift, Lambda, Step Functions, DMS, Lake Formation, MWAA, Airflow, SNS, RDS, Aurora PostgreSQL, EC2, IAM, CloudWatch, QuickSight \\
+\textbf{Data Engineering:} ETL/ELT, Data Ingestion, Data Modeling, Data Warehousing, Medallion Architecture, Metadata-Driven Pipelines, Data Quality, Reconciliation, PII Masking, RBAC \\
+\textbf{Engineering Tools:} Boto3, Git, GitHub, CI/CD, Docker
+\end{rSection}
+
+\begin{rSection}{Education}
+\textbf{Bachelor of Engineering in Computer Engineering} \hfill 2016 - 2020\\
+Babaria Institute of Technology \hfill CGPA: 8.46/10
+\end{rSection}
+
+\end{document}

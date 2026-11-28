@@ -45,5 +45,5 @@ in any folder, then point `NODE_PATH` at its `node_modules`).
 
 ## Résumé
 
-`static/resume.pdf` is served as `/resume.pdf`. The source is LaTeX kept in Overleaf (`resume.cls`). Replace the PDF
+`static/resume.pdf` is served as `/resume.pdf`. The source is `resume/MainKishResume.tex`, built in Overleaf with `resume.cls`. Replace the PDF
 only with a version Kishan has approved.
