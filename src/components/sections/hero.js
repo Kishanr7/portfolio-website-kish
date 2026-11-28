@@ -16,9 +16,7 @@ const Hero = () => (
       quietly wrong. The newest is <a href="#projects">3 a.m. Incident</a>, a daily SQL mystery.
     </p>
     <p>
-      You can reach me by <a href={`mailto:${email}`}>email</a> or on{' '}
-      <a href="https://www.linkedin.com/in/kishan-rekhadia-757b69126/">LinkedIn</a>. My code is on{' '}
-      <a href="https://github.com/Kishanr7">GitHub</a>.
+      The easiest way to reach me is email: <a href={`mailto:${email}`}>{email}</a>.
     </p>
   </section>
 );

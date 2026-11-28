@@ -25,7 +25,7 @@ update is a patch.
   CHANGELOG.
 - lexicon-companion and BugSeed, private works in progress, named with one line each and no link.
 - **Writing** section back on the page: the latest Hashnode posts (the three-part PII series) with dates.
-- Footer credit to Brittany Chiang's v4 template, which the site started from.
+- `README.md`, crediting Brittany Chiang's v4, which the site started from.
 - `tools/qa/`: Playwright checks for 14 screen sizes in Chromium and WebKit with accessibility basics, links and
   link-preview tags, and page speed on a throttled phone.
 - `CHANGELOG.md` and `CONTRIBUTING.md`.
@@ -38,6 +38,7 @@ update is a patch.
 - The intro is written in the first person and links to the newest project. Experience is now **Work**, with the
   independent migration, certifications and award in one short paragraph; the separate "Selected work", "Contact" and
   "Skills" blocks are folded into Work, the intro and a short **Tools** paragraph.
+- The 3 a.m. Incident picture is a real screenshot of a case in play, not the game's promo image.
 - New link-preview image and favicon to match.
 - Every link is at least 40 px tall on touch screens.
 

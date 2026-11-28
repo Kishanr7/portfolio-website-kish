@@ -17,11 +17,6 @@ const StyledFooter = styled.footer`
     display: inline-block;
     padding: 11px 0;
   }
-
-  a.inline {
-    display: inline;
-    padding: 0;
-  }
 `;
 
 const Footer = () => (
@@ -36,13 +31,6 @@ const Footer = () => (
       ))}
       {' · '}
       <a href="/resume.pdf">Résumé (PDF)</a>
-    </p>
-    <p>
-      Built with Gatsby, starting from{' '}
-      <a className="inline" href="https://github.com/bchiang7/v4">
-        Brittany Chiang’s v4 template
-      </a>
-      .
     </p>
   </StyledFooter>
 );
