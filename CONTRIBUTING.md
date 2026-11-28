@@ -7,7 +7,7 @@ This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Netlify from `m
 - **Only true, checkable claims.** Every metric, employer, date and project fact must match the résumé or the project's
   own README and changelog. If it can't be checked, leave it out.
 - **Never link a private repository.** Private projects get a name and one line at most.
-- **Keep the template credit** in the footer and the `LICENSE` file.
+- **Keep the template credit** in `README.md` and the `LICENSE` file (MIT).
 
 ## Setup
 
