@@ -1,27 +1,21 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import styled, { ThemeProvider } from 'styled-components';
 import { Head, Nav, Footer } from '@components';
-import { GlobalStyle, theme } from '@styles';
-
-const Page = styled.div`
-  min-height: 100vh;
-  background: var(--ink-900);
-`;
+import { GlobalStyle } from '@styles';
 
 const Layout = ({ children }) => (
-  <ThemeProvider theme={theme}>
+  <>
     <Head />
     <GlobalStyle />
-    <Page>
-      <a className="skip-to-content" href="#content">
-        Skip to main content
-      </a>
-      <Nav />
-      <main id="content">{children}</main>
-      <Footer />
-    </Page>
-  </ThemeProvider>
+    <a className="skip" href="#content">
+      Skip to content
+    </a>
+    <Nav />
+    <main id="content" className="wrap">
+      {children}
+    </main>
+    <Footer />
+  </>
 );
 
 Layout.propTypes = {

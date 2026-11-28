@@ -1,0 +1,50 @@
+# Changelog
+
+All notable changes to this site are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
+[Semantic Versioning](https://semver.org/): a new section or redesign is a minor or major version; a fix or content
+update is a patch.
+
+## [Unreleased]
+
+## [2.0.0] - 2026-11-28: Recent work first, plainer design
+
+### Added
+
+- **Projects** section after the intro: 3 a.m. Incident (daily SQL mystery game: preview image, what it is, how it is
+  built and tested, links to play, source and changelog) and goldcheck (finds the rows that prove AI-written SQL wrong:
+  counterexample screenshot, BIRD result, links to source and write-up). Facts come from each repo's README and
+  CHANGELOG.
+- lexicon-companion and BugSeed, private works in progress, named with one line each and no link.
+- **Writing** section back on the page: the latest Hashnode posts (the three-part PII series) with dates.
+- `README.md`, crediting Brittany Chiang's v4, which the site started from.
+- `tools/qa/`: Playwright checks for 14 screen sizes in Chromium and WebKit with accessibility basics, links and
+  link-preview tags, and page speed on a throttled phone.
+- `CHANGELOG.md` and `CONTRIBUTING.md`.
+
+### Changed
+
+- **Redesign.** One readable column of text in the reader's system serif, black on white (or light on dark), with plain
+  underlined links. Gone: the web fonts, uppercase labels, badges, pills, cards, shadows, stat tiles and arrow icons.
+  The page is lighter: about 160 KB on a first visit, down from about 220 KB.
+- The intro is written in the first person and links to the newest project. Experience is now **Work**, with the
+  independent migration, certifications and award in one short paragraph; the separate "Selected work", "Contact" and
+  "Skills" blocks are folded into Work, the intro and a short **Tools** paragraph.
+- The 3 a.m. Incident picture is a real screenshot of a case in play, not the game's promo image.
+- New link-preview image and favicon to match.
+- Every link is at least 40 px tall on touch screens.
+
+### Removed
+
+- The template author's leftover content (`content/` jobs, projects and posts), icons, hooks, images and fonts, none of
+  which the page used.
+
+## [1.0.0] - 2026-10-04: Data engineering portfolio
+
+The site as rebuilt around Kishan's own data engineering work in September and October 2026 (commits `407f6e5` to
+`3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
+résumé, a warm light and dark theme, and the old Gatsby service worker retired.
+
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/Kishanr7/portfolio-website-kish/compare/3abe8d0...v2.0.0
+[1.0.0]: https://github.com/Kishanr7/portfolio-website-kish/tree/3abe8d0

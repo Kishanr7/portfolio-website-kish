@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Kishan Rekhadia | Senior Consultant, Data Engineering',
     description:
-      'Senior Consultant in Data Engineering building AWS financial-data platforms, migration pipelines, reconciliation tooling and cloud automation.',
+      'Senior Consultant in Data Engineering building AWS data platforms. Maker of 3 a.m. Incident, a daily SQL mystery game, and goldcheck, which proves when AI-written SQL is wrong.',
     siteUrl: 'https://kish7.netlify.app',
     image: '/kishan-rekhadia-og.png',
     twitterUsername: '@kish07_',
@@ -35,8 +35,8 @@ module.exports = {
         name: 'Kishan Rekhadia | Data Engineering',
         short_name: 'Kishan Rekhadia',
         start_url: '/',
-        background_color: config.colors.darkNavy,
-        theme_color: config.colors.green,
+        background_color: config.colors.background,
+        theme_color: config.colors.theme,
         display: 'minimal-ui',
         icon: 'src/images/monogram.png',
       },
@@ -49,27 +49,6 @@ module.exports = {
       options: {
         name: `images`,
         path: `${__dirname}/src/images`,
-      },
-    },
-    {
-      resolve: 'gatsby-source-filesystem',
-      options: {
-        name: 'content',
-        path: `${__dirname}/content/`,
-      },
-    },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `posts`,
-        path: `${__dirname}/content/posts`,
-      },
-    },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `projects`,
-        path: `${__dirname}/content/projects`,
       },
     },
     {
@@ -91,7 +70,7 @@ module.exports = {
               maxWidth: 700,
               linkImagesToOriginal: true,
               quality: 90,
-              tracedSVG: { color: config.colors.green },
+              tracedSVG: { color: config.colors.theme },
             },
           },
           {

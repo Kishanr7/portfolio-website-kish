@@ -17,23 +17,14 @@ module.exports = {
   ],
 
   navLinks: [
-    {
-      name: 'Experience',
-      url: '/#experience',
-    },
-    {
-      name: 'Work',
-      url: '/#work',
-    },
-    {
-      name: 'Contact',
-      url: '/#contact',
-    },
+    { name: 'Projects', url: '/#projects' },
+    { name: 'Work', url: '/#work' },
+    { name: 'Writing', url: '/#writing' },
   ],
 
+  // Used by the web app manifest.
   colors: {
-    green: '#5368c8',
-    navy: '#f7f6f2',
-    darkNavy: '#f7f6f2',
+    background: '#ffffff',
+    theme: '#1f1f1f',
   },
 };

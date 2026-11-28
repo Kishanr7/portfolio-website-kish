@@ -2,33 +2,37 @@ const https = require('https');
 const path = require('path');
 
 const BLOG_FEED = process.env.HASHNODE_FEED_URL || 'https://kish.hashnode.dev/rss.xml';
+// Fallback if the Hashnode feed can't be reached at build time. Keep in step with the blog.
 const VERIFIED_POSTS = [
   {
-    title: 'Protecting PII data on the cloud: Deep Dive into Encryption',
+    title:
+      'Part 3: Joining on Encrypted Data: Deterministic, Probabilistic and Homomorphic Encryption on AWS',
     excerpt:
-      'A practical AWS-focused guide to protecting sensitive data with encryption at rest and in transit.',
+      'Join on encrypted PII without exposing it. AES-SIV, AES-GCM, blind indexes and homomorphic encryption, with a working AWS Glue and KMS example.',
+    url: 'https://kish.hashnode.dev/deterministic-probabilistic-homomorphic-encryption-pii-aws',
+    publishedAt: '2026-11-19T08:08:15.000Z',
+    readingTime: 17,
+    tags: ['PII', 'Encryption', 'AWS Glue'],
+  },
+  {
+    title:
+      'Part 2: Encryption at Rest and in Transit on AWS: S3, RDS, Redshift, CloudFront and Bedrock',
+    excerpt:
+      'How encryption at rest and in transit protect PII on AWS: S3, RDS, Redshift, EBS, CloudFront, VPN and Bedrock, with practical setup steps.',
     url: 'https://kish.hashnode.dev/protecting-pii-data-on-the-cloud-deep-dive-into-encryption',
-    publishedAt: '2025-09-02T00:00:00.000Z',
+    publishedAt: '2025-09-02T12:44:45.000Z',
     readingTime: 19,
-    tags: ['AWS', 'Encryption', 'Data security'],
+    tags: ['PII', 'Encryption', 'AWS'],
   },
   {
-    title: 'Essential Cloud Techniques for Protecting PII Data (Part 1)',
+    title:
+      'Part 1: A Data Engineer’s Map of PII Protection: Encryption, Masking, Tokenization and More',
     excerpt:
-      'A layered look at encryption, masking, privacy transformations and governance for cloud data platforms.',
+      'Encryption, masking, hashing, tokenization and differential privacy for PII in the cloud, and when a data engineer should use each one.',
     url: 'https://kish.hashnode.dev/essential-cloud-techniques-for-protecting-pii-data-part-1',
-    publishedAt: '2025-07-16T00:00:00.000Z',
+    publishedAt: '2025-07-16T05:58:39.000Z',
     readingTime: 11,
-    tags: ['PII', 'Cloud security', 'Data engineering'],
-  },
-  {
-    title: 'My Experience of Learning HTML, CSS, and JavaScript',
-    excerpt:
-      'Reflections on learning front-end fundamentals through interactive lessons and small practical projects.',
-    url: 'https://kish.hashnode.dev/my-experience-of-learning-html-css-and-javascript',
-    publishedAt: '2023-06-01T00:00:00.000Z',
-    readingTime: 2,
-    tags: ['HTML', 'CSS', 'JavaScript'],
+    tags: ['PII', 'Data masking', 'Cloud'],
   },
 ];
 
@@ -183,12 +187,9 @@ exports.onCreateWebpackConfig = ({ stage, loaders, actions }) => {
       alias: {
         '@components': path.resolve(__dirname, 'src/components'),
         '@config': path.resolve(__dirname, 'src/config'),
-        '@fonts': path.resolve(__dirname, 'src/fonts'),
-        '@hooks': path.resolve(__dirname, 'src/hooks'),
         '@images': path.resolve(__dirname, 'src/images'),
         '@pages': path.resolve(__dirname, 'src/pages'),
         '@styles': path.resolve(__dirname, 'src/styles'),
-        '@utils': path.resolve(__dirname, 'src/utils'),
       },
     },
   });
