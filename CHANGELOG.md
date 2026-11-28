@@ -7,28 +7,36 @@ update is a patch.
 
 ## [Unreleased]
 
-## [2.0.0] - 2026-11-28: Recent work first
+## [2.0.0] - 2026-11-28: Recent work first, plainer design
 
 ### Added
 
-- **Recent projects** section, right after the intro: 3 a.m. Incident (daily SQL mystery game, with its preview image,
-  latest release and links to play, source and releases) and goldcheck (finds the rows that prove AI-written SQL wrong,
-  with its counterexample screenshot, benchmark result and links to source and write-up).
-- Two private projects in progress, lexicon-companion and BugSeed, listed with one line each and no link.
-- A small "New" link in the intro that jumps to 3 a.m. Incident.
-- **Writing** section back on the page, as a dated list of the latest Hashnode posts (including the PII-on-the-cloud
-  series), with the full list one click away.
-- Credit to Brittany Chiang's v4 template in the footer, as its licence and author ask.
-- `tools/qa/`: Playwright checks for screen sizes and accessibility basics, links and link-preview tags, and page speed on
-  a throttled phone.
+- **Projects** section after the intro: 3 a.m. Incident (daily SQL mystery game: preview image, what it is, how it is
+  built and tested, links to play, source and changelog) and goldcheck (finds the rows that prove AI-written SQL wrong:
+  counterexample screenshot, BIRD result, links to source and write-up). Facts come from each repo's README and
+  CHANGELOG.
+- lexicon-companion and BugSeed, private works in progress, named with one line each and no link.
+- **Writing** section back on the page: the latest Hashnode posts (the three-part PII series) with dates.
+- Footer credit to Brittany Chiang's v4 template, which the site started from.
+- `tools/qa/`: Playwright checks for 14 screen sizes in Chromium and WebKit with accessibility basics, links and
+  link-preview tags, and page speed on a throttled phone.
 - `CHANGELOG.md` and `CONTRIBUTING.md`.
 
 ### Changed
 
-- Navigation: Projects, Experience, Writing, Contact, Résumé. Contact moved to the end of the page.
-- Search and link-preview description mentions the two projects.
-- Every link and button is at least 40 px tall on touch screens (brand mark, company links, phone menu, footer links,
-  "All articles", "Connect on LinkedIn").
+- **Redesign.** One readable column of text in the reader's system serif, black on white (or light on dark), with plain
+  underlined links. Gone: the web fonts, uppercase labels, badges, pills, cards, shadows, stat tiles and arrow icons.
+  The page is lighter: about 160 KB on a first visit, down from about 220 KB.
+- The intro is written in the first person and links to the newest project. Experience is now **Work**, with the
+  independent migration, certifications and award in one short paragraph; the separate "Selected work", "Contact" and
+  "Skills" blocks are folded into Work, the intro and a short **Tools** paragraph.
+- New link-preview image and favicon to match.
+- Every link is at least 40 px tall on touch screens.
+
+### Removed
+
+- The template author's leftover content (`content/` jobs, projects and posts), icons, hooks, images and fonts, none of
+  which the page used.
 
 ## [1.0.0] - 2026-10-04: Data engineering portfolio
 
