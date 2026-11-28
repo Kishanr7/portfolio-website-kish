@@ -13,6 +13,11 @@ const status = async url => {
   for (const method of ['HEAD', 'GET']) {
     try {
       const r = await fetch(url, { method, redirect: 'follow', headers: { 'User-Agent': UA } });
+      if (r.status === 429) {
+        // GitHub rate-limits quick bursts; wait and ask once more.
+        await new Promise(res => setTimeout(res, 5000));
+        return (await fetch(url, { redirect: 'follow', headers: { 'User-Agent': UA } })).status;
+      }
       if (r.status < 400 || method === 'GET') {
         return r.status;
       }

@@ -62,7 +62,7 @@ function audit(touch) {
     if (
       st.visibility === 'hidden' ||
       st.display === 'none' ||
-      el.closest('dialog:not([open]), .skip-to-content')
+      el.closest('dialog:not([open]), .skip, .skip-to-content')
     ) {
       continue;
     }
@@ -79,7 +79,7 @@ function audit(touch) {
       const r = el.getBoundingClientRect();
       if (
         !r.width ||
-        el.closest('dialog:not([open]), .skip-to-content') ||
+        el.closest('dialog:not([open]), .skip, .skip-to-content') ||
         el.getAttribute('tabindex') === '-1'
       ) {
         continue;
