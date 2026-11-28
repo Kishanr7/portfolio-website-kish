@@ -9,75 +9,61 @@ const WritingSection = styled.section`
     justify-content: space-between;
     gap: 28px;
   }
+
   .header-row .text-link {
-    margin-bottom: 48px;
+    display: inline-block;
+    padding: 10px 0;
+    margin-bottom: 30px;
     font-family: var(--font-mono);
-    font-size: 12px;
+    font-size: 13px;
     white-space: nowrap;
   }
 
   .articles {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--border);
+    list-style: none;
+  }
+
+  .articles li {
+    border-top: 1px solid var(--border);
+  }
+
+  .articles a {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 28px;
+    padding: 20px 0;
   }
 
-  article {
-    display: flex;
-    min-height: 330px;
-    flex-direction: column;
-    padding: 28px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    background: var(--surface-card);
-    transition: border-color var(--transition), transform var(--transition);
+  .title {
+    color: var(--cream-50);
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.3;
+    transition: color var(--transition);
   }
 
-  article:hover {
-    border-color: var(--border-strong);
-    transform: translateY(-4px);
+  .articles a:hover .title,
+  .articles a:focus-visible .title {
+    color: var(--mint-300);
+  }
+
+  .excerpt {
+    grid-column: 1;
+    color: var(--sage-400);
+    font-size: 16px;
   }
 
   .meta {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 26px;
+    grid-row: 1;
+    grid-column: 2;
     color: var(--sage-400);
     font-family: var(--font-mono);
-    font-size: 10px;
-  }
-  h3 {
-    margin-bottom: 16px;
-    font-size: 26px;
-    line-height: 1.1;
-  }
-  .excerpt {
-    display: -webkit-box;
-    overflow: hidden;
-    color: var(--sage-400);
-    font-size: 16px;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 4;
-  }
-  .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin: auto 0 20px;
-    padding: 24px 0 0;
-    list-style: none;
-  }
-  .tags li {
-    color: var(--mint-300);
-    font-family: var(--font-mono);
-    font-size: 9px;
-    text-transform: uppercase;
-  }
-  .read-link {
-    color: var(--cream-100);
-    font-family: var(--font-mono);
-    font-size: 11px;
+    font-size: 12px;
+    text-align: right;
+    white-space: nowrap;
   }
 
   .fallback {
@@ -87,21 +73,24 @@ const WritingSection = styled.section`
     color: var(--sage-400);
   }
 
-  @media (max-width: 900px) {
-    .articles {
-      grid-template-columns: 1fr;
-    }
-    article {
-      min-height: auto;
-    }
-  }
   @media (max-width: 620px) {
     .header-row {
       align-items: flex-start;
       flex-direction: column;
     }
+
     .header-row .text-link {
-      margin: -18px 0 32px;
+      margin: -18px 0 28px;
+    }
+
+    .articles a {
+      grid-template-columns: 1fr;
+    }
+
+    .meta {
+      grid-row: auto;
+      grid-column: 1;
+      text-align: left;
     }
   }
 `;
@@ -140,7 +129,7 @@ const Writing = () => {
           <div className="section-heading">
             <p className="eyebrow">Writing</p>
             <h2 id="writing-title">Notes on data systems and security.</h2>
-            <p>Recent articles from my Hashnode publication.</p>
+            <p>Including a series on protecting PII on the cloud, from my Hashnode blog.</p>
           </div>
           <a
             className="text-link"
@@ -152,31 +141,20 @@ const Writing = () => {
         </div>
 
         {posts.length ? (
-          <div className="articles">
+          <ul className="articles">
             {posts.map(post => (
-              <article key={post.url}>
-                <div className="meta">
-                  <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
-                  <span>{post.readingTime} min read</span>
-                </div>
-                <h3>{post.title}</h3>
-                <p className="excerpt">{post.excerpt}</p>
-                <ul className="tags" aria-label="Article tags">
-                  {post.tags.slice(0, 3).map(tag => (
-                    <li key={tag}>{tag}</li>
-                  ))}
-                </ul>
-                <a
-                  className="read-link"
-                  href={post.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Read ${post.title}`}>
-                  Read on Hashnode ↗
+              <li key={post.url}>
+                <a href={post.url} target="_blank" rel="noopener noreferrer">
+                  <span className="title">{post.title}</span>
+                  <span className="excerpt">{post.excerpt}</span>
+                  <span className="meta">
+                    <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time> ·{' '}
+                    {post.readingTime} min
+                  </span>
                 </a>
-              </article>
+              </li>
             ))}
-          </div>
+          </ul>
         ) : (
           <div className="fallback">
             <p>
