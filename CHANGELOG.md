@@ -7,6 +7,14 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-11-28: Updated résumé
+
+### Changed
+
+- `/resume.pdf` is the December 2026 résumé: a Projects section with 3 a.m. Incident and goldcheck above the Heroku-to-AWS
+  migration, and certifications on three labelled lines so it stays on two pages. Same contact details as before.
+- The résumé's LaTeX source is in `resume/MainKishResume.tex` (it builds in Overleaf with `resume.cls`).
+
 ## [2.0.0] - 2026-11-28: Recent work first, plainer design
 
 ### Added
@@ -44,6 +52,7 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.0...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/Kishanr7/portfolio-website-kish/compare/3abe8d0...v2.0.0
 [1.0.0]: https://github.com/Kishanr7/portfolio-website-kish/tree/3abe8d0
