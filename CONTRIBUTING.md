@@ -1,0 +1,49 @@
+# Contributing
+
+This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Netlify from `main` to https://kish7.netlify.app.
+
+## Rules for content
+
+- **Only true, checkable claims.** Every metric, employer, date and project fact must match the résumé or the project's
+  own README and changelog. If it can't be checked, leave it out.
+- **Never link a private repository.** Private projects get a name and one line at most.
+- **Keep the template credit** in the footer and the `LICENSE` file.
+
+## Setup
+
+Node 18.20.8 (see `netlify.toml`) and Yarn 1.
+
+```sh
+npx yarn@1.22.22 install --frozen-lockfile
+npx yarn@1.22.22 develop     # http://localhost:8000
+npx yarn@1.22.22 build       # production build into public/
+npx yarn@1.22.22 serve       # serve the build at http://localhost:9000
+```
+
+## Checks
+
+Run against `yarn serve` before every pull request, and against the Netlify deploy preview and the live site after
+merging. They need Playwright with Chromium and WebKit (`npm i playwright && npx playwright install chromium webkit`
+in any folder, then point `NODE_PATH` at its `node_modules`).
+
+- `node tools/qa/responsive.js [url] [--shots dir]`: 14 Windows, Mac, Android, iPhone and iPad sizes. No sideways
+  scroll, nothing off screen, tap targets at least 40 px, no page errors, and accessibility basics.
+- `node tools/qa/links-meta.js [url]`: every link answers 200 and the link-preview tags are present.
+- `node tools/qa/perf.js [url]`: first and repeat visit on a throttled phone (slow 4G, 4x CPU).
+
+## Changes
+
+- **One branch per change**, cut from `main`, named by type and version: `feat/v2.1.0-short-name`, `fix/v2.0.1-…`.
+- **Commits** follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `style:`,
+  `test:`, `chore:`), with a body explaining why when it isn't obvious.
+- **Changelog:** add a section to [CHANGELOG.md](CHANGELOG.md) and bump `version` in `package.json`.
+- **Pull request** against `main`, titled `vX.Y.Z: what changed`. The body says what and why, then a Tests line.
+- **Merge with a merge commit** (`Merge vX.Y.Z: what changed (#N)`). Merging publishes the site. Head branches are
+  deleted automatically.
+- **Tag and release:** tag `vX.Y.Z` on the merge commit and publish a GitHub release whose notes are that version's
+  changelog section.
+
+## Résumé
+
+`static/resume.pdf` is served as `/resume.pdf`. The source is LaTeX kept in Overleaf (`resume.cls`). Replace the PDF
+only with a version Kishan has approved.
