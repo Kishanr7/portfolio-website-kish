@@ -6,4 +6,3 @@ export { default as Hero } from './sections/hero';
 export { default as Projects } from './sections/projects';
 export { default as Jobs } from './sections/jobs';
 export { default as Writing } from './sections/writing';
-export { default as Skills } from './sections/skills';

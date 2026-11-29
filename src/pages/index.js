@@ -1,5 +1,5 @@
 import React from 'react';
-import { Hero, Jobs, Layout, Projects, Skills, Writing } from '@components';
+import { Hero, Jobs, Layout, Projects, Writing } from '@components';
 
 const IndexPage = () => (
   <Layout>
@@ -7,7 +7,6 @@ const IndexPage = () => (
     <Projects />
     <Jobs />
     <Writing />
-    <Skills />
   </Layout>
 );
 
