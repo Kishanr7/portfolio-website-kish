@@ -16,8 +16,8 @@ const GlobalStyle = createGlobalStyle`
     background: var(--bg);
     color: var(--text);
     font-family: var(--serif);
-    font-size: 19px;
-    line-height: 1.6;
+    font-size: 16px;
+    line-height: 1.55;
     overflow-wrap: break-word;
   }
 
@@ -32,23 +32,25 @@ const GlobalStyle = createGlobalStyle`
     line-height: 1.25;
   }
 
-  h1 { font-size: 2rem; }
+  h1 { font-size: 1.75rem; }
 
   h2 {
-    margin: 3.2rem 0 1rem;
-    font-size: 1.45rem;
+    margin: 2.2rem 0 0.75rem;
+    font-size: 1.2rem;
   }
 
   h3 {
-    margin: 2.2rem 0 0.4rem;
-    font-size: 1.15rem;
+    margin: 1.4rem 0 0.2rem;
+    font-size: 1rem;
   }
 
-  p, ul { margin: 0 0 1rem; }
+  p, ul { margin: 0 0 0.8rem; }
 
   ul { padding-left: 1.2rem; }
 
-  li + li { margin-top: 0.35rem; }
+  li + li { margin-top: 0.2rem; }
+
+  .prose { max-width: 40rem; }
 
   a {
     color: var(--link);
@@ -91,9 +93,8 @@ const GlobalStyle = createGlobalStyle`
   }
 
   @media (max-width: 480px) {
-    body { font-size: 18px; }
     .wrap { width: min(100% - 32px, var(--measure)); }
-    h1 { font-size: 1.75rem; }
+    h1 { font-size: 1.6rem; }
   }
 `;
 

@@ -14,7 +14,7 @@ const variables = css`
     --focus: #1a4fb4;
     --serif: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
     --mono: ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace;
-    --measure: 42rem;
+    --measure: 60rem;
   }
 
   @media (prefers-color-scheme: dark) {

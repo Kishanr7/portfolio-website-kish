@@ -29,6 +29,7 @@ in any folder, then point `NODE_PATH` at its `node_modules`).
 - `node tools/qa/responsive.js [url] [--shots dir]`: 14 Windows, Mac, Android, iPhone and iPad sizes. No sideways
   scroll, nothing off screen, tap targets at least 40 px, no page errors, and accessibility basics.
 - `node tools/qa/links-meta.js [url]`: every link answers 200 and the link-preview tags are present.
+- `node tools/qa/length.js [url]`: the page stays short (about 3 laptop screens, 3.5 phone screens).
 - `node tools/qa/perf.js [url]`: first and repeat visit on a throttled phone (slow 4G, 4x CPU).
 
 ## Changes

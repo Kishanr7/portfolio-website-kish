@@ -7,6 +7,25 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.2] - 2026-11-29: Shorter page, project cards, new icon
+
+### Changed
+
+- **Less than half the scrolling.** The home page is 1,705 px tall on a 1366×768 laptop (2.2 screens, down from 4,791 px /
+  6.2) and 2,090 px on a phone (2.5 screens, down from 5,899 px / 7.0).
+- **Projects are cards side by side**: four in a row on laptops, two on tablets, and a swipeable strip on phones (an idea
+  from a reviewer). No screenshots, and no release history on the page.
+- lexicon-companion and BugSeed are now open source: each card says a little more about how it works and links to its
+  source.
+- Smaller, tighter text (16 px). One line per role under Work (an idea from a reviewer), with Deloitte and Infosys linked
+  and a pointer to the résumé for the rest. The separate Tools section is gone.
+- **New site icon:** white "KR" on black, legible at 16 px on light and dark browser tabs.
+
+### Added
+
+- `tools/qa/length.js`: fails if the page grows past about 3 laptop screens (2,400 px at 1366×768) or 3.5 phone screens
+  (3,000 px at 390×844).
+
 ## [2.0.1] - 2026-11-28: Updated résumé
 
 ### Changed
@@ -53,7 +72,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.1...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.2...HEAD
+[2.0.2]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/Kishanr7/portfolio-website-kish/compare/3abe8d0...v2.0.0
 [1.0.0]: https://github.com/Kishanr7/portfolio-website-kish/tree/3abe8d0

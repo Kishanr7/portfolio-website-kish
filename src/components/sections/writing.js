@@ -9,13 +9,13 @@ const Section = styled.section`
   }
 
   li + li {
-    margin-top: 0.9rem;
+    margin-top: 0.5rem;
   }
 
   .date {
     display: block;
     color: var(--muted);
-    font-size: 0.85rem;
+    font-size: 0.8rem;
   }
 `;
 
@@ -47,7 +47,7 @@ const Writing = () => {
   );
 
   return (
-    <Section id="writing" aria-labelledby="writing-title">
+    <Section id="writing" className="prose" aria-labelledby="writing-title">
       <h2 id="writing-title">Writing</h2>
       <p>
         I write on <a href="https://kish.hashnode.dev/">Hashnode</a>, mostly about protecting

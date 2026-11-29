@@ -2,8 +2,8 @@ import React from 'react';
 import { email } from '@config';
 
 const Hero = () => (
-  <section aria-labelledby="name">
-    <h1 id="name" style={{ marginTop: '2.4rem', marginBottom: '1rem' }}>
+  <section className="prose" aria-labelledby="name">
+    <h1 id="name" style={{ margin: '1.6rem 0 0.75rem' }}>
       Kishan Rekhadia
     </h1>
     <p>
@@ -12,11 +12,8 @@ const Hero = () => (
       masking, reconciliation, and the pipelines that hold them together.
     </p>
     <p>
-      Outside work I make small tools and a game about the same problem: data that looks fine and is
-      quietly wrong. The newest is <a href="#projects">3 a.m. Incident</a>, a daily SQL mystery.
-    </p>
-    <p>
-      The easiest way to reach me is email: <a href={`mailto:${email}`}>{email}</a>.
+      Outside work I build small tools and a game about the same problem: data that looks fine and
+      is quietly wrong. Email me at <a href={`mailto:${email}`}>{email}</a>.
     </p>
   </section>
 );
