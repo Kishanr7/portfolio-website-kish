@@ -1,39 +1,31 @@
 import React from 'react';
 import styled from 'styled-components';
 
+// One line per role; the résumé has the rest.
 const roles = [
   {
     title: 'Senior Consultant, Data Engineering',
     company: 'Deloitte',
     site: 'https://www.deloitte.com/',
     when: 'Jun 2026 – now',
-    bullets: [
-      'Project senior lead across ETL, reporting, analytics and infrastructure; designed an event-driven AWS platform from on-premises ingestion to dashboards, with auditing and monitoring at each stage.',
-      'Reworked AWS Glue and PySpark jobs and cut their measured runtime by 70%.',
-      'Set daily priorities and blocker reviews that helped the team deliver 30 use cases on schedule.',
-    ],
+    line:
+      'Project senior lead across ETL, reporting and analytics on AWS; reworked Glue and PySpark jobs to cut their runtime by 70%.',
   },
   {
     title: 'Consultant, Data Engineering',
     company: 'Deloitte',
     site: 'https://www.deloitte.com/',
     when: 'Oct 2023 – May 2026',
-    bullets: [
-      'Moved more than 10 TB from Oracle and 30 TB from a SAS warehouse to Amazon S3 as Parquet, which cut the storage bill by 65%.',
-      'Built deterministic PII masking in Glue and PySpark, and metadata-driven reconciliation across Oracle, S3, RDS and Redshift.',
-      'Orchestrated ingestion, masking and reconciliation with Step Functions, Lambda, Glue and SNS, with automated alerts.',
-    ],
+    line:
+      'Moved 40+ TB from Oracle and a SAS warehouse to Amazon S3, cutting the storage bill by 65%, with PII masking and reconciliation built in.',
   },
   {
     title: 'Data Engineer',
     company: 'Infosys',
     site: 'https://www.infosys.com/',
     when: 'Jun 2021 – Sep 2023',
-    bullets: [
-      'Built Python ingestion services on EC2, Lambda and S3 for a US financial-services client, scheduled with Airflow on MWAA.',
-      'Built Python and SQL reconciliation, 90 times faster than the process it replaced.',
-      'Automated Amazon QuickSight asset migration within and across AWS accounts with Python and Boto3.',
-    ],
+    line:
+      'Built Python ingestion on AWS and Airflow for a US financial-services client, and reconciliation 90 times faster than before.',
   },
 ];
 
@@ -69,18 +61,12 @@ const Jobs = () => (
           </span>
           <span className="when">{role.when}</span>
         </h3>
-        <ul>
-          {role.bullets.map(bullet => (
-            <li key={bullet}>{bullet}</li>
-          ))}
-        </ul>
+        <p>{role.line}</p>
       </article>
     ))}
     <p>
-      Also: four AWS certifications (including Solutions Architect Professional), Deloitte’s
-      President Bonus in 2026, and an independent Heroku-to-AWS migration that halved a client’s
-      hosting cost. Day to day I use Python, SQL, PySpark, Glue, Lambda, Step Functions, S3,
-      Redshift, Lake Formation and Airflow.
+      Also: four AWS certifications and Deloitte’s President Bonus in 2026. More detail in my{' '}
+      <a href="/resume.pdf">résumé (PDF)</a>.
     </p>
   </Section>
 );

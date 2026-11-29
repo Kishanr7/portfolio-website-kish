@@ -11,14 +11,14 @@ update is a patch.
 
 ### Changed
 
-- **Less than half the scrolling.** The home page is 1,986 px tall on a 1366×768 laptop (2.6 screens, down from 4,791 px /
-  6.2) and 2,587 px on a phone (3.1 screens, down from 5,899 px / 7.0).
+- **Less than half the scrolling.** The home page is 1,705 px tall on a 1366×768 laptop (2.2 screens, down from 4,791 px /
+  6.2) and 2,090 px on a phone (2.5 screens, down from 5,899 px / 7.0).
 - **Projects are cards side by side**: four in a row on laptops, two on tablets, and a swipeable strip on phones (an idea
   from a reviewer). No screenshots, and no release history on the page.
 - lexicon-companion and BugSeed are now open source: each card says a little more about how it works and links to its
   source.
-- Smaller, tighter text (16 px). Three highlights per role under Work, and Deloitte and Infosys link to their sites; certifications, award, the independent migration
-  and everyday tools are one short paragraph. The separate Tools section is gone.
+- Smaller, tighter text (16 px). One line per role under Work (an idea from a reviewer), with Deloitte and Infosys linked
+  and a pointer to the résumé for the rest. The separate Tools section is gone.
 - **New site icon:** white "KR" on black, legible at 16 px on light and dark browser tabs.
 
 ### Added
