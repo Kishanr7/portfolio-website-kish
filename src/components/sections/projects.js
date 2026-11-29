@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 
-// Facts come from each repository's README. Private repositories are named, never linked.
+// Facts come from each repository's README. Link a repository only once it is public.
 const projects = [
   {
     name: '3 a.m. Incident',
@@ -27,15 +27,19 @@ const projects = [
   },
   {
     name: 'lexicon-companion',
-    kind: 'Private · in progress',
+    url: 'https://github.com/Kishanr7/lexicon-companion',
+    kind: 'Self-hosted web app · open source, in progress',
     text:
       'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi. Or scan the page with your phone and tap the word: the sentence fills itself in, and the photo never leaves the phone.',
+    links: [['Source', 'https://github.com/Kishanr7/lexicon-companion']],
   },
   {
     name: 'BugSeed',
-    kind: 'Private · prototype',
+    url: 'https://github.com/Kishanr7/bugseed',
+    kind: 'Python CLI · open source, prototype',
     text:
       'Shrinks a data-dependent failure into a small example that another developer can replay without installing anything. It removes records and reruns your script after every change, keeping only what still triggers the exact same failure.',
+    links: [['Source', 'https://github.com/Kishanr7/bugseed']],
   },
 ];
 

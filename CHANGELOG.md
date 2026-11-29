@@ -15,7 +15,8 @@ update is a patch.
   6.2) and 2,587 px on a phone (3.1 screens, down from 5,899 px / 7.0).
 - **Projects are cards side by side**: four in a row on laptops, two on tablets, and a swipeable strip on phones (an idea
   from a reviewer). No screenshots, and no release history on the page.
-- lexicon-companion and BugSeed each say a little more about how they work.
+- lexicon-companion and BugSeed are now open source: each card says a little more about how it works and links to its
+  source.
 - Smaller, tighter text (16 px). Three highlights per role under Work, and Deloitte and Infosys link to their sites; certifications, award, the independent migration
   and everyday tools are one short paragraph. The separate Tools section is gone.
 - **New site icon:** white "KR" on black, legible at 16 px on light and dark browser tabs.
