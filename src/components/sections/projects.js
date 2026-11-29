@@ -29,13 +29,13 @@ const projects = [
     name: 'lexicon-companion',
     kind: 'Private · in progress',
     text:
-      'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi.',
+      'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi. Or scan the page with your phone and tap the word: the sentence fills itself in, and the photo never leaves the phone.',
   },
   {
     name: 'BugSeed',
     kind: 'Private · prototype',
     text:
-      'Shrinks a data-dependent failure into a small example that another developer can replay without installing anything.',
+      'Shrinks a data-dependent failure into a small example that another developer can replay without installing anything. It removes records and reruns your script after every change, keeping only what still triggers the exact same failure.',
   },
 ];
 
