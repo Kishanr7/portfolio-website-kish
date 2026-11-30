@@ -7,7 +7,7 @@ update is a patch.
 
 ## [Unreleased]
 
-## [2.0.3] - 2026-11-30: Wider, even project cards
+## [2.0.3] - 2026-11-30: Wider cards, game link, life off the clock
 
 ### Changed
 
