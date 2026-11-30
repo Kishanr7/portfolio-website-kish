@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 
-// One line per role; the résumé has the rest.
+// One line per role; the resume has the rest.
 const roles = [
   {
     title: 'Senior Consultant, Data Engineering',
@@ -66,7 +66,7 @@ const Jobs = () => (
     ))}
     <p>
       Also: four AWS certifications and Deloitte’s President Bonus in 2026. More detail in my{' '}
-      <a href="/resume.pdf">résumé (PDF)</a>.
+      <a href="/resume.pdf">resume (PDF)</a>.
     </p>
   </Section>
 );

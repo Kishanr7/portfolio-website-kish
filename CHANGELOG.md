@@ -7,6 +7,17 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.4] - 2026-12-01: "Resume" without accents
+
+### Changed
+
+- The menu, footer and Work section say "Resume" instead of "Résumé", the more common spelling for international
+  readers and searches. The PDF link is unchanged (`/resume.pdf`).
+
+### Fixed
+
+- The 2.0.3 entry below now mentions music and gives the final page heights, matching the GitHub release notes.
+
 ## [2.0.3] - 2026-11-30: Wider cards, game link, life off the clock
 
 ### Changed
@@ -16,8 +27,8 @@ update is a patch.
 - **Even cards.** Shorter lexicon-companion and BugSeed descriptions, so the four cards have six or seven lines each and no
   empty gap at the bottom. Cards are 301 px tall, down from 389 px.
 - In the intro, "game" links to 3 a.m. Incident, and one sentence says what I do off the clock: Counter-Strike,
-  perfumes and attars, and books (linked to Goodreads). Both ideas came from a reviewer.
-- The page is 1,667 px tall on a 1366×768 laptop (2.2 screens) and 2,122 px on a phone (2.5 screens).
+  perfumes and attars, reading (linked to Goodreads) and music. Both ideas came from a reviewer.
+- The page is 1,691 px tall on a 1366×768 laptop (2.2 screens) and 2,171 px on a phone (2.6 screens).
 
 ## [2.0.2] - 2026-11-29: Shorter page, project cards, new icon
 
@@ -84,7 +95,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.3...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.4...HEAD
+[2.0.4]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.2...v2.0.3
 [2.0.2]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.0...v2.0.1
