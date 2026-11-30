@@ -28,9 +28,9 @@ const projects = [
   {
     name: 'lexicon-companion',
     url: 'https://github.com/Kishanr7/lexicon-companion',
-    kind: 'Self-hosted web app · open source, in progress',
+    kind: 'Web app · open source, in progress',
     text:
-      'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi. Or scan the page with your phone and tap the word: the sentence fills itself in, and the photo never leaves the phone.',
+      'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi. Or scan the page with your phone and tap the word.',
     links: [['Source', 'https://github.com/Kishanr7/lexicon-companion']],
   },
   {
@@ -38,7 +38,7 @@ const projects = [
     url: 'https://github.com/Kishanr7/bugseed',
     kind: 'Python CLI · open source, prototype',
     text:
-      'Shrinks a data-dependent failure into a small example that another developer can replay without installing anything. It removes records and reruns your script after every change, keeping only what still triggers the exact same failure.',
+      'Shrinks a data-dependent failure into a small example anyone can replay without installing it. It drops records and reruns your script, keeping only what still fails the same way.',
     links: [['Source', 'https://github.com/Kishanr7/bugseed']],
   },
 ];
