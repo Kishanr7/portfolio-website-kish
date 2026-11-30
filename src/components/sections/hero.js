@@ -14,9 +14,10 @@ const Hero = () => (
     <p>
       Outside work I build small tools and a{' '}
       <a href="https://3am-incident-kish.netlify.app">game</a> about the same problem: data that
-      looks fine and is quietly wrong. Off the clock: over 5,000 hours of Counter-Strike, from 1.6
-      to CS2; a collection of perfumes, attars and bakhoor; and books, which I track on{' '}
-      <a href="https://www.goodreads.com/user/show/194834084-kishanr">Goodreads</a>. Email me at <a href={`mailto:${email}`}>{email}</a>.
+      looks fine and is quietly wrong. When I’m not working I’m usually playing Counter-Strike
+      (5,000+ hours, going back to 1.6), adding to my perfume and attar shelf, or reading. My books
+      are on <a href="https://www.goodreads.com/user/show/194834084-kishanr">Goodreads</a>. Email me
+      at <a href={`mailto:${email}`}>{email}</a>.
     </p>
   </section>
 );
