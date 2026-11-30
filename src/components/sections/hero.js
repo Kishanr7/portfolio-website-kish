@@ -12,8 +12,12 @@ const Hero = () => (
       masking, reconciliation, and the pipelines that hold them together.
     </p>
     <p>
-      Outside work I build small tools and a game about the same problem: data that looks fine and
-      is quietly wrong. Email me at <a href={`mailto:${email}`}>{email}</a>.
+      Outside work I build small tools and a{' '}
+      <a href="https://3am-incident-kish.netlify.app">game</a> about the same problem: data that
+      looks fine and is quietly wrong. When I’m not working I’m usually playing Counter-Strike
+      (5,000+ hours, going back to 1.6), adding to my perfume and attar shelf, reading, or putting
+      on whatever music fits my mood. My books are on <a href="https://www.goodreads.com/user/show/194834084-kishanr">Goodreads</a>. Email me
+      at <a href={`mailto:${email}`}>{email}</a>.
     </p>
   </section>
 );
