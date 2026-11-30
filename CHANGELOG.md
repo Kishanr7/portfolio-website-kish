@@ -15,6 +15,7 @@ update is a patch.
   231 px. Reading text (intro and Work) stays at 640 px, about 70 characters a line.
 - **Even cards.** Shorter lexicon-companion and BugSeed descriptions, so the four cards have six or seven lines each and no
   empty gap at the bottom. Cards are 301 px tall, down from 389 px.
+- In the intro, "game" links to 3 a.m. Incident (a reviewer's idea).
 - The page is 1,617 px tall on a 1366×768 laptop (2.1 screens) and 2,047 px on a phone (2.4 screens).
 
 ## [2.0.2] - 2026-11-29: Shorter page, project cards, new icon
