@@ -1,6 +1,6 @@
 # kish7.netlify.app
 
-Kishan Rekhadia's personal site: recent projects, work history, writing and résumé. Built with Gatsby and deployed by
+Kishan Rekhadia's personal site: recent projects, work history, writing and resume. Built with Gatsby and deployed by
 Netlify from `main`.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to run it and check changes, and [CHANGELOG.md](CHANGELOG.md) for what changed.

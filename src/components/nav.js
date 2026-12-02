@@ -42,7 +42,7 @@ const Nav = () => (
           </li>
         ))}
         <li>
-          <a href="/resume.pdf">Résumé (PDF)</a>
+          <a href="/resume.pdf">Resume (PDF)</a>
         </li>
       </ul>
     </nav>

@@ -4,7 +4,7 @@ This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Netlify from `m
 
 ## Rules for content
 
-- **Only true, checkable claims.** Every metric, employer, date and project fact must match the résumé or the project's
+- **Only true, checkable claims.** Every metric, employer, date and project fact must match the resume or the project's
   own README and changelog. If it can't be checked, leave it out.
 - **Never link a private repository.** Private projects get a name and one line at most.
 - **Keep the template credit** in `README.md` and the `LICENSE` file (MIT).
@@ -44,7 +44,7 @@ in any folder, then point `NODE_PATH` at its `node_modules`).
 - **Tag and release:** tag `vX.Y.Z` on the merge commit and publish a GitHub release whose notes are that version's
   changelog section.
 
-## Résumé
+## Resume
 
 `static/resume.pdf` is served as `/resume.pdf`. The source is `resume/MainKishResume.tex`, built in Overleaf with `resume.cls`. Replace the PDF
 only with a version Kishan has approved.

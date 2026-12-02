@@ -30,7 +30,7 @@ const Footer = () => (
         </React.Fragment>
       ))}
       {' · '}
-      <a href="/resume.pdf">Résumé (PDF)</a>
+      <a href="/resume.pdf">Resume (PDF)</a>
     </p>
   </StyledFooter>
 );
