@@ -17,7 +17,6 @@ update is a patch.
 ### Changed
 
 - Cards run three to a row, in order of closeness to data engineering.
-- The resume source has a headline, a shorter summary and the new projects.
 
 ## [2.0.4] - 2026-12-01: "Resume" without accents
 
