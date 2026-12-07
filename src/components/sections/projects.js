@@ -11,8 +11,26 @@ const projects = [
       'Promotes S3-backed QuickSight dashboards across environments and accounts: export, plan, signed approval, apply, read-back. Tested against local endpoints, not yet live AWS.',
     links: [
       ['Source', 'https://github.com/Kishanr7/quicksight-object-migration'],
-      ['qs-preflight', 'https://github.com/Kishanr7/qs-preflight'],
     ],
+  },
+  {
+    name: '3 a.m. Incident',
+    url: 'https://3am-incident-kish.netlify.app',
+    kind: 'Browser game · open source',
+    text:
+      'A daily SQL mystery for people who work with data: every job says SUCCESS, but the number is wrong. Real SQLite in the browser, ten real failure patterns, self-tested on over 1,100 generated cases.',
+    links: [
+      ['Play today’s case', 'https://3am-incident-kish.netlify.app'],
+      ['Source', 'https://github.com/Kishanr7/3am-incident'],
+    ],
+  },
+  {
+    name: 'lexicon-companion',
+    url: 'https://github.com/Kishanr7/lexicon-companion',
+    kind: 'Web app · open source, in progress',
+    text:
+      'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi. Or scan the page with your phone and tap the word.',
+    links: [['Source', 'https://github.com/Kishanr7/lexicon-companion']],
   },
   {
     name: 'tzskew',
@@ -35,25 +53,6 @@ const projects = [
       ['Source', 'https://github.com/Kishanr7/goldcheck'],
       ['Write-up', 'https://github.com/Kishanr7/goldcheck/blob/main/docs/WRITEUP.md'],
     ],
-  },
-  {
-    name: '3 a.m. Incident',
-    url: 'https://3am-incident-kish.netlify.app',
-    kind: 'Browser game · open source',
-    text:
-      'A daily SQL mystery for people who work with data: every job says SUCCESS, but the number is wrong. Real SQLite in the browser, ten real failure patterns, self-tested on over 1,100 generated cases.',
-    links: [
-      ['Play today’s case', 'https://3am-incident-kish.netlify.app'],
-      ['Source', 'https://github.com/Kishanr7/3am-incident'],
-    ],
-  },
-  {
-    name: 'lexicon-companion',
-    url: 'https://github.com/Kishanr7/lexicon-companion',
-    kind: 'Web app · open source, in progress',
-    text:
-      'A self-hosted reading companion: save each new word with the sentence, book and page where you met it, in English or Hindi. Or scan the page with your phone and tap the word.',
-    links: [['Source', 'https://github.com/Kishanr7/lexicon-companion']],
   },
   {
     name: 'BugSeed',

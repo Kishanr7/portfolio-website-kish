@@ -12,12 +12,12 @@ update is a patch.
 ### Added
 
 - The intro says I'm open to remote roles or relocation.
-- Project cards for qs-migrate (with qs-preflight) and tzskew, listed first.
+- Project cards for qs-migrate and tzskew.
 - `/resume.pdf` adds qs-migrate to its projects, with the game and the freelance migration cut to one line each.
 
 ### Changed
 
-- Cards run three to a row, in order of closeness to data engineering.
+- Cards run three to a row: qs-migrate, 3 a.m. Incident and lexicon-companion first.
 
 ## [2.0.4] - 2026-12-01: "Resume" without accents
 
