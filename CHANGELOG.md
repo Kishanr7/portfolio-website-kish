@@ -7,6 +7,18 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.5] - 2026-12-07: Open to remote, new data tools
+
+### Added
+
+- The intro says I'm open to remote roles or relocation.
+- Project cards for qs-migrate (with qs-preflight) and tzskew, listed first.
+
+### Changed
+
+- Cards run three to a row, in order of closeness to data engineering.
+- The resume source has a headline, a shorter summary and the new projects.
+
 ## [2.0.4] - 2026-12-01: "Resume" without accents
 
 ### Changed
@@ -95,7 +107,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.4...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.5...HEAD
+[2.0.5]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.4...v2.0.5
 [2.0.4]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.2...v2.0.3
 [2.0.2]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.1...v2.0.2

@@ -4,14 +4,25 @@ import styled from 'styled-components';
 // Facts come from each repository's README. Link a repository only once it is public.
 const projects = [
   {
-    name: '3 a.m. Incident',
-    url: 'https://3am-incident-kish.netlify.app',
-    kind: 'Browser game · open source',
+    name: 'qs-migrate',
+    url: 'https://github.com/Kishanr7/quicksight-object-migration',
+    kind: 'Python CLI · open source',
     text:
-      'A daily SQL mystery for people who work with data: every job says SUCCESS, but the number is wrong. Real SQLite in the browser, ten real failure patterns, self-tested on over 1,100 generated cases.',
+      'Promotes S3-backed QuickSight dashboards across environments and accounts: export, plan, signed approval, apply, read-back. Tested against local endpoints, not yet live AWS.',
     links: [
-      ['Play today’s case', 'https://3am-incident-kish.netlify.app'],
-      ['Source', 'https://github.com/Kishanr7/3am-incident'],
+      ['Source', 'https://github.com/Kishanr7/quicksight-object-migration'],
+      ['qs-preflight', 'https://github.com/Kishanr7/qs-preflight'],
+    ],
+  },
+  {
+    name: 'tzskew',
+    url: 'https://github.com/Kishanr7/tzskew',
+    kind: 'Python package · open source',
+    text:
+      'Catches timezone-rule differences between Python and PostgreSQL that would move transactions into a different reporting day.',
+    links: [
+      ['Source', 'https://github.com/Kishanr7/tzskew'],
+      ['PyPI', 'https://pypi.org/project/tzskew/'],
     ],
   },
   {
@@ -23,6 +34,17 @@ const projects = [
     links: [
       ['Source', 'https://github.com/Kishanr7/goldcheck'],
       ['Write-up', 'https://github.com/Kishanr7/goldcheck/blob/main/docs/WRITEUP.md'],
+    ],
+  },
+  {
+    name: '3 a.m. Incident',
+    url: 'https://3am-incident-kish.netlify.app',
+    kind: 'Browser game · open source',
+    text:
+      'A daily SQL mystery for people who work with data: every job says SUCCESS, but the number is wrong. Real SQLite in the browser, ten real failure patterns, self-tested on over 1,100 generated cases.',
+    links: [
+      ['Play today’s case', 'https://3am-incident-kish.netlify.app'],
+      ['Source', 'https://github.com/Kishanr7/3am-incident'],
     ],
   },
   {
@@ -46,7 +68,7 @@ const projects = [
 const Section = styled.section`
   .grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     margin: 0 0 0.8rem;
     padding: 0;
@@ -86,6 +108,7 @@ const Section = styled.section`
   }
 
   .links a {
+    min-width: 40px;
     display: inline-block;
     padding: 9px 0;
   }
@@ -137,7 +160,7 @@ const Projects = () => (
       ))}
     </ul>
     <p className="muted">
-      Older code, including QuickSight migration scripts, is{' '}
+      Older code is{' '}
       <a href="https://github.com/Kishanr7?tab=repositories">on GitHub</a>.
     </p>
   </Section>

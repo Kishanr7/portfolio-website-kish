@@ -13,12 +13,14 @@
 
 \begin{document}
 
+% Headline, centred under the contact lines (resume.cls takes only two address lines).
+\centerline{\textbf{Senior Data Engineer $\cdot$ AWS, PySpark, Python}}
+
 \begin{rSection}{Professional Summary}
 \begin{itemize}
   \setlength{\itemsep}{-1pt}
-  \item Senior Consultant in Data Engineering with 5+ years of experience building AWS data platforms for financial-services programs.
-  \item Project senior lead across ETL, reporting, analytics, and infrastructure, with hands-on architecture and implementation using Python, SQL, and PySpark.
-  \item Delivered 40+ TB migrations, reduced AWS Glue runtime by 70\%, lowered storage costs by 65\%, and made reconciliation 90 times faster.
+  \item 5+ years building AWS data platforms for financial-services programs; currently Senior Consultant and project senior lead at Deloitte.
+  \item Moved 40+ TB to Amazon S3 and cut storage costs by 65\%, reduced AWS Glue runtime by 70\%, and made reconciliation 90 times faster.
 \end{itemize}
 \end{rSection}
 
@@ -30,13 +32,11 @@
 Deloitte \hfill \textit{Pune, India}
 \begin{itemize}
   \itemsep -1pt
-  \item Serve as project senior lead across ETL, reporting, analytics, and infrastructure for financial-services data programs, setting technical direction and coordinating delivery across workstreams.
+  \item Lead ETL, reporting, analytics, and infrastructure workstreams as project senior lead, setting technical direction; the team delivered 30 use cases within the agreed timeline.
   \item Designed an event-driven AWS data platform spanning ingestion, bronze/silver processing, analytics and model-refresh triggers, with audit and monitoring controls across stages.
   \item Re-engineered AWS Glue and PySpark workloads, reducing measured runtime by 70\%.
   \item Reworked SCD transformation logic to correct how historical changes were recorded in financial data.
   \item Designed archival and manual data-capture frameworks for long-term retention and source-system gaps in downstream analytics.
-  \item Established daily priorities and blocker reviews that helped the team deliver 30 use cases within the agreed timeline.
-  \item Contributed technical RFP responses and on-site infrastructure assessments for cloud migration and modernization.
 \end{itemize}
 
 \needspace{8\baselineskip}
@@ -65,15 +65,23 @@ Infosys Ltd. \hfill \textit{Pune, India}
 
 \end{rSection}
 
-% Dec 2026: "Independent Project" became "Projects", with the two open-source projects added first.
+% Projects closest to data engineering first.
 \begin{rSection}{Projects}
-\needspace{6\baselineskip}
-\textbf{3 a.m. Incident - Daily SQL Mystery Game} \hfill Nov 2026 - Present\\
-\href{https://3am-incident-kish.netlify.app}{3am-incident-kish.netlify.app} $|$ \href{https://github.com/Kishanr7/3am-incident}{github.com/Kishanr7/3am-incident} \hfill \textit{Open source}
+\needspace{7\baselineskip}
+\textbf{qs-migrate - QuickSight Dashboard Promotion} \hfill Dec 2026\\
+\href{https://github.com/Kishanr7/quicksight-object-migration}{github.com/Kishanr7/quicksight-object-migration} \hfill \textit{Open source}
 \begin{itemize}
   \itemsep -1pt
-  \item Built a browser game where players debug real data-pipeline failures with SQL, running SQLite in WebAssembly as an offline web app with 10 seeded case types and three difficulty levels.
-  \item Added self-tests across 1,100+ generated cases and cross-browser play-through tests; shipped v0.1 to v1.9.3 with a changelog.
+  \item Released a Python CLI that promotes S3-backed QuickSight dashboards across environments and accounts: export, reviewable plan, KMS-signed approval, apply, and read-back verification; tested against local AWS-style endpoints.
+  \item Built its companion CI check, \href{https://github.com/Kishanr7/qs-preflight}{qs-preflight}, which finds unintended S3 manifest locations in an asset bundle before import.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\textbf{tzskew - Reporting-Date Timezone Checker} \hfill Dec 2026\\
+\href{https://github.com/Kishanr7/tzskew}{github.com/Kishanr7/tzskew} $|$ \href{https://pypi.org/project/tzskew/}{pypi.org/project/tzskew} \hfill \textit{Open source}
+\begin{itemize}
+  \itemsep -1pt
+  \item Published a Python package that finds transactions Python and PostgreSQL would place in different reporting days because their timezone rules differ.
 \end{itemize}
 
 \needspace{4\baselineskip}
@@ -84,13 +92,20 @@ Infosys Ltd. \hfill \textit{Pune, India}
   \item Built a Python tool that shrinks a database to the 2-3 real rows proving AI-written SQL wrong and names the clause at fault; shrank 100 of 100 sampled BIRD benchmark errors to 10 rows or fewer.
 \end{itemize}
 
-\needspace{5\baselineskip}
+\needspace{4\baselineskip}
+\textbf{3 a.m. Incident - Daily SQL Mystery Game} \hfill Nov 2026 - Present\\
+\href{https://3am-incident-kish.netlify.app}{3am-incident-kish.netlify.app} $|$ \href{https://github.com/Kishanr7/3am-incident}{github.com/Kishanr7/3am-incident} \hfill \textit{Open source}
+\begin{itemize}
+  \itemsep -1pt
+  \item Built a browser game where players debug data-pipeline failures with SQL, using SQLite in WebAssembly and self-tests across 1,100+ generated cases.
+\end{itemize}
+
+\needspace{4\baselineskip}
 \textbf{AWS Cloud Migration - Client Website} \hfill Sep 2025 - Oct 2025\\
 Independent / Freelance \hfill \textit{Remote}
 \begin{itemize}
   \itemsep -1pt
-  \item Migrated a production website from Heroku to AWS, containerizing frontend, backend, and database services with Docker and deploying versioned images through Amazon ECR and Lightsail.
-  \item Reduced hosting costs by 50\%, configured Route 53 for the domain cutover, and automated database and SSL certificate backups.
+  \item Moved a production website from Heroku to AWS with Docker, ECR, Lightsail, and Route 53, cutting hosting costs by 50\% and automating database and SSL certificate backups.
 \end{itemize}
 \end{rSection}
 
