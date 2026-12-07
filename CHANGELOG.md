@@ -13,6 +13,7 @@ update is a patch.
 
 - The intro says I'm open to remote roles or relocation.
 - Project cards for qs-migrate (with qs-preflight) and tzskew, listed first.
+- `/resume.pdf` adds qs-migrate to its projects, with the game and the freelance migration cut to one line each.
 
 ### Changed
 
