@@ -9,7 +9,7 @@ const Hero = () => (
     <p>
       I’m a data engineer in Surat, India, and a Senior Consultant at Deloitte. For over five years
       I’ve built data platforms on AWS for financial-services clients: large migrations, PII
-      masking, reconciliation, and the pipelines that hold them together.
+      masking, reconciliation, and the pipelines that hold them together. I’m open to remote roles or relocation.
     </p>
     <p>
       Outside work I build small tools and a{' '}
