@@ -2,8 +2,8 @@
   "name": "Kishan Rekhadia | Data Engineering",
   "short_name": "Kishan Rekhadia",
   "start_url": "/",
-  "background_color": "#f7f6f2",
-  "theme_color": "#5368c8",
+  "background_color": "#ffffff",
+  "theme_color": "#1f1f1f",
   "display": "minimal-ui",
   "icons": [
     {
