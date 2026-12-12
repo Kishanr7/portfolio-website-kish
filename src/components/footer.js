@@ -9,7 +9,11 @@ const StyledFooter = styled.footer`
   color: var(--muted);
   font-size: 0.85rem;
 
+  /* Spaced like the top nav: no separators to strand when a phone wraps the row. */
   p {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.1rem;
     margin: 0 0 0.4rem;
   }
 
@@ -24,12 +28,10 @@ const Footer = () => (
     <p>
       <a href={`mailto:${email}`}>Email me</a>
       {socialMedia.map(({ name, url }) => (
-        <React.Fragment key={name}>
-          {' · '}
-          <a href={url}>{name}</a>
-        </React.Fragment>
+        <a key={name} href={url}>
+          {name}
+        </a>
       ))}
-      {' · '}
       <a href="/resume.pdf">Resume (PDF)</a>
     </p>
   </StyledFooter>

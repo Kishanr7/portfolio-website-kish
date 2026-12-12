@@ -7,6 +7,13 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.7] - 2026-12-12: Footer and app colours
+
+### Fixed
+
+- On phones the footer links wrap without leaving a stray separator.
+- Installed as an app, the site uses its current colours, not the old blue and off-white.
+
 ## [2.0.6] - 2026-12-12: Ripple
 
 ### Added
@@ -117,7 +124,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.6...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.7...HEAD
+[2.0.7]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.4...v2.0.5
 [2.0.4]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.3...v2.0.4
