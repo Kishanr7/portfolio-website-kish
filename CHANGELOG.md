@@ -7,6 +7,16 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.6] - 2026-12-12: Ripple
+
+### Added
+
+- Project card for Ripple.
+
+### Removed
+
+- The BugSeed card. The repository stays public.
+
 ## [2.0.5] - 2026-12-07: Open to remote, new data tools
 
 ### Added
@@ -107,7 +117,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.5...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.6...HEAD
+[2.0.6]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.4...v2.0.5
 [2.0.4]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.2...v2.0.3

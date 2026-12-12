@@ -44,6 +44,17 @@ const projects = [
     ],
   },
   {
+    name: 'Ripple',
+    url: 'https://kishanr7.github.io/ripple/',
+    kind: 'Web app · open source',
+    text:
+      'Remove one technology and see which lighting designs break. A sourced dependency graph with AND/OR impact analysis, 26 tests.',
+    links: [
+      ['Try it', 'https://kishanr7.github.io/ripple/'],
+      ['Source', 'https://github.com/Kishanr7/ripple'],
+    ],
+  },
+  {
     name: 'goldcheck',
     url: 'https://github.com/Kishanr7/goldcheck',
     kind: 'Python CLI · open source',
@@ -53,14 +64,6 @@ const projects = [
       ['Source', 'https://github.com/Kishanr7/goldcheck'],
       ['Write-up', 'https://github.com/Kishanr7/goldcheck/blob/main/docs/WRITEUP.md'],
     ],
-  },
-  {
-    name: 'BugSeed',
-    url: 'https://github.com/Kishanr7/bugseed',
-    kind: 'Python CLI · open source, prototype',
-    text:
-      'Shrinks a data-dependent failure into a small example anyone can replay without installing it. It drops records and reruns your script, keeping only what still fails the same way.',
-    links: [['Source', 'https://github.com/Kishanr7/bugseed']],
   },
 ];
 
