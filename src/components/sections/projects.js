@@ -15,12 +15,12 @@ const projects = [
   },
   {
     name: '3 a.m. Incident',
-    url: 'https://3am-incident-kish.netlify.app',
+    url: 'https://3am.kishanr7.com',
     kind: 'Browser game · open source',
     text:
       'A daily SQL mystery for people who work with data: every job says SUCCESS, but the number is wrong. Real SQLite in the browser, ten real failure patterns, self-tested on over 1,100 generated cases.',
     links: [
-      ['Play today’s case', 'https://3am-incident-kish.netlify.app'],
+      ['Play today’s case', 'https://3am.kishanr7.com'],
       ['Source', 'https://github.com/Kishanr7/3am-incident'],
     ],
   },

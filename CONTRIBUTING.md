@@ -1,6 +1,6 @@
 # Contributing
 
-This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Netlify from `main` to https://kish7.netlify.app.
+This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Cloudflare Pages from `main` to https://kishanr7.com.
 
 ## Rules for content
 
@@ -11,7 +11,7 @@ This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Netlify from `m
 
 ## Setup
 
-Node 18.20.8 (see `netlify.toml`) and Yarn 1.
+Node 18.20.8 (see `.nvmrc`) and Yarn 1.22.22.
 
 ```sh
 npx yarn@1.22.22 install --frozen-lockfile
@@ -22,7 +22,7 @@ npx yarn@1.22.22 serve       # serve the build at http://localhost:9000
 
 ## Checks
 
-Run against `yarn serve` before every pull request, and against the Netlify deploy preview and the live site after
+Run against `yarn serve` before every pull request, and against the Cloudflare Pages preview and the live site after
 merging. They need Playwright with Chromium and WebKit (`npm i playwright && npx playwright install chromium webkit`
 in any folder, then point `NODE_PATH` at its `node_modules`).
 

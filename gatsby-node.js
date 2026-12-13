@@ -44,7 +44,7 @@ const requestText = (url, redirects = 0) =>
         timeout: 8000,
         headers: {
           Accept: 'application/rss+xml, application/xml;q=0.9, text/xml;q=0.8',
-          'User-Agent': 'KishanRekhadiaPortfolio/1.0 (+https://kish7.netlify.app)',
+          'User-Agent': 'KishanRekhadiaPortfolio/1.0 (+https://kishanr7.com)',
         },
       },
       response => {
