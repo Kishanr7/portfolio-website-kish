@@ -5,7 +5,7 @@ module.exports = {
     title: 'Kishan Rekhadia | Senior Consultant, Data Engineering',
     description:
       'Senior Consultant in Data Engineering building AWS data platforms. Maker of 3 a.m. Incident, a daily SQL mystery game, and goldcheck, which proves when AI-written SQL is wrong.',
-    siteUrl: 'https://kish7.netlify.app',
+    siteUrl: 'https://kishanr7.com',
     image: '/kishan-rekhadia-og.png',
     twitterUsername: '@kish07_',
   },
@@ -25,8 +25,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-robots-txt`,
       options: {
-        host: 'https://kish7.netlify.app',
-        sitemap: 'https://kish7.netlify.app/sitemap-index.xml',
+        host: 'https://kishanr7.com',
+        sitemap: 'https://kishanr7.com/sitemap-index.xml',
       },
     },
     {
