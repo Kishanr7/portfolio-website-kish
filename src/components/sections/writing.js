@@ -30,7 +30,7 @@ const formatDate = value =>
 const Writing = () => {
   const data = useStaticQuery(graphql`
     query HashnodeWriting {
-      allHashnodePost(sort: { fields: publishedAt, order: DESC }, limit: 3) {
+      allHashnodePost(sort: { publishedAt: DESC }, limit: 3) {
         nodes {
           title
           excerpt
