@@ -1,7 +1,7 @@
 # kishanr7.com
 
 Kishan Rekhadia's personal site: recent projects, work history, writing and resume. Built with Gatsby and deployed by
-Cloudflare Pages from `main`.
+Cloudflare Pages from `main`. The separate `netlify-redirect` branch serves the retiring worker and forwards old URLs.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to run it and check changes, and [CHANGELOG.md](CHANGELOG.md) for what changed.
 
