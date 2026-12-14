@@ -1,5 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
+import { resumeUrl } from '@config';
 
 // One line per role; the resume has the rest.
 const roles = [
@@ -65,8 +66,8 @@ const Jobs = () => (
       </article>
     ))}
     <p>
-      Also: four AWS certifications and Deloitte’s President Bonus in 2026. More detail in my{' '}
-      <a href="/resume.pdf">resume (PDF)</a>.
+      I hold five AWS certifications and three Microsoft Azure certifications. In 2026, I received
+      Deloitte’s President Bonus. See my <a href={resumeUrl}>resume (PDF)</a> for details.
     </p>
   </Section>
 );

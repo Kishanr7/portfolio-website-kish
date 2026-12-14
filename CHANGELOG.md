@@ -7,6 +7,14 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.10] - 2026-12-14: Update résumé and certifications
+
+### Fixed
+
+- Updated the two-page résumé and Work section to reflect five AWS and three Microsoft Azure certifications.
+- Removed expired Developer and SysOps credentials. All eight listed credentials link to their verification pages.
+- Updated all résumé links and required browsers to revalidate the PDF so returning visitors get the latest copy.
+
 ## [2.0.9] - 2026-12-14: Cloudflare Web Analytics
 
 ### Fixed
@@ -146,7 +154,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.9...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.10...HEAD
+[2.0.10]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.9...v2.0.10
 [2.0.9]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.8...v2.0.9
 [2.0.8]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.6...v2.0.7
