@@ -1,4 +1,4 @@
-const https = require('https');
+const { requestText, validArticle } = require('./scripts/hashnode');
 const path = require('path');
 
 const BLOG_FEED = process.env.HASHNODE_FEED_URL || 'https://kish.hashnode.dev/rss.xml';
@@ -35,47 +35,6 @@ const VERIFIED_POSTS = [
     tags: ['PII', 'Data masking', 'Cloud'],
   },
 ];
-
-const requestText = (url, redirects = 0) =>
-  new Promise((resolve, reject) => {
-    const request = https.get(
-      url,
-      {
-        timeout: 8000,
-        headers: {
-          Accept: 'application/rss+xml, application/xml;q=0.9, text/xml;q=0.8',
-          'User-Agent': 'KishanRekhadiaPortfolio/1.0 (+https://kishanr7.com)',
-        },
-      },
-      response => {
-        if (response.statusCode >= 300 && response.statusCode < 400 && response.headers.location) {
-          response.resume();
-          if (redirects >= 3) {
-            reject(new Error('Too many redirects while loading the Hashnode feed.'));
-            return;
-          }
-          resolve(requestText(new URL(response.headers.location, url).toString(), redirects + 1));
-          return;
-        }
-
-        if (response.statusCode !== 200) {
-          response.resume();
-          reject(new Error(`Hashnode feed returned HTTP ${response.statusCode}.`));
-          return;
-        }
-
-        response.setEncoding('utf8');
-        let body = '';
-        response.on('data', chunk => {
-          body += chunk;
-        });
-        response.on('end', () => resolve(body));
-      },
-    );
-
-    request.on('timeout', () => request.destroy(new Error('Hashnode feed request timed out.')));
-    request.on('error', reject);
-  });
 
 const decodeEntities = value =>
   value
@@ -119,7 +78,7 @@ const parseFeed = xml =>
         tags,
       };
     })
-    .filter(post => post.title && post.url && post.publishedAt)
+    .filter(validArticle)
     .slice(0, 3);
 
 exports.createSchemaCustomization = ({ actions }) => {
@@ -141,7 +100,11 @@ exports.sourceNodes = async ({ actions, createContentDigest, createNodeId, repor
   try {
     const feedPosts = parseFeed(await requestText(BLOG_FEED));
     posts = feedPosts.length ? feedPosts : VERIFIED_POSTS;
-    reporter.info(`Loaded ${posts.length} article${posts.length === 1 ? '' : 's'} from Hashnode.`);
+    if (!feedPosts.length) {
+      reporter.warn('No valid Hashnode articles. Using verified fallback posts.');
+    } else {
+      reporter.info(`Loaded ${posts.length} articles from Hashnode.`);
+    }
   } catch (error) {
     reporter.warn(
       `Hashnode RSS was unavailable; using the verified article fallback. ${error.message}`,

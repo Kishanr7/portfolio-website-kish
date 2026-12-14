@@ -7,6 +7,21 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.8] - 2026-12-14: Cloudflare migration and build hardening
+
+### Changed
+
+- Moved the portfolio to kishanr7.com on Cloudflare Pages and updated the 3 a.m. Incident links.
+  The old Netlify site redirects visitors while still serving its retiring service worker.
+- Updated Gatsby from 3 to 5, React from 17 to 18 and Node from 18 to 22. Removed unused Markdown and image plugins.
+
+### Fixed
+
+- Restored immediate browser revalidation for the service worker and manifest on the custom domain.
+- Added a content security policy with per-build script hashes and blocked framing.
+- Restricted Hashnode requests, redirects and article links to the blog. Limited feed size and retained fallback posts.
+- Refreshed the lockfile and patched transitive dependencies, including the decoder used by Gatsby's query parser.
+
 ## [2.0.7] - 2026-12-12: Footer and app colours
 
 ### Fixed
@@ -124,7 +139,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.7...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.8...HEAD
+[2.0.8]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.4...v2.0.5

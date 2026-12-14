@@ -1,6 +1,6 @@
 # Contributing
 
-This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Cloudflare Pages from `main` to https://kishanr7.com.
+This is Kishan Rekhadia's portfolio: a Gatsby 5 site deployed by Cloudflare Pages from `main` to https://kishanr7.com.
 
 ## Rules for content
 
@@ -11,14 +11,24 @@ This is Kishan Rekhadia's portfolio: a Gatsby 3 site deployed by Cloudflare Page
 
 ## Setup
 
-Node 18.20.8 (see `.nvmrc`) and Yarn 1.22.22.
+Node 22.24.0 (see `.nvmrc`) and Yarn 1.22.22.
 
 ```sh
 npx yarn@1.22.22 install --frozen-lockfile
+npm test                     # feed validation and query decoding
 npx yarn@1.22.22 develop     # http://localhost:8000
 npx yarn@1.22.22 build       # production build into public/
 npx yarn@1.22.22 serve       # serve the build at http://localhost:9000
 ```
+
+Set `NODE_VERSION=22.24.0` for Cloudflare Pages preview and production. Use
+`npx --yes yarn@1.22.22 install --frozen-lockfile && npm run build` with output directory `public`.
+The build script adds hashes for Gatsby's inline scripts to the deployed headers. Running Gatsby directly skips this.
+Keep the cache rule for `kishanr7.com/sw.js` and `/manifest.json` on **Respect origin TTL**.
+Keep `netlify-redirect` separate from `main`.
+
+When upgrading Gatsby, review the Yarn resolutions. Remove the CommonJS adapter when Gatsby's query parser
+can use the patched ESM decoder directly. Run `yarn audit` and check that no high or critical advisories return.
 
 ## Checks
 
