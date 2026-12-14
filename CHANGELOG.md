@@ -7,6 +7,13 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.9] - 2026-12-14: Cloudflare Web Analytics
+
+### Fixed
+
+- Allowed the standard and versioned Cloudflare Web Analytics beacon paths in the content security policy.
+  Analytics reports still go to the site's own endpoint, and Gatsby's inline scripts still require build-time hashes.
+
 ## [2.0.8] - 2026-12-14: Cloudflare migration and build hardening
 
 ### Changed
@@ -139,7 +146,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.8...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.9...HEAD
+[2.0.9]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.8...v2.0.9
 [2.0.8]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.5...v2.0.6
