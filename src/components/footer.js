@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { email, socialMedia } from '@config';
+import { email, resumeUrl, socialMedia } from '@config';
 
 const StyledFooter = styled.footer`
   margin-top: 3.5rem;
@@ -32,7 +32,7 @@ const Footer = () => (
           {name}
         </a>
       ))}
-      <a href="/resume.pdf">Resume (PDF)</a>
+      <a href={resumeUrl}>Resume (PDF)</a>
     </p>
   </StyledFooter>
 );

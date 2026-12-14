@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { navLinks } from '@config';
+import { navLinks, resumeUrl } from '@config';
 
 const Header = styled.header`
   padding: 22px 0 0;
@@ -42,7 +42,7 @@ const Nav = () => (
           </li>
         ))}
         <li>
-          <a href="/resume.pdf">Resume (PDF)</a>
+          <a href={resumeUrl}>Resume (PDF)</a>
         </li>
       </ul>
     </nav>

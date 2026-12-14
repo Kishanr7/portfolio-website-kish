@@ -1,4 +1,5 @@
 module.exports = {
+  resumeUrl: '/resume.pdf?v=2.0.10',
   email: 'kishanrekhadia79@gmail.com',
 
   socialMedia: [
