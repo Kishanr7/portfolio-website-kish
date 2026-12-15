@@ -27,8 +27,10 @@ The build script adds hashes for Gatsby's inline scripts to the deployed headers
 Keep the cache rule for `kishanr7.com/sw.js` and `/manifest.json` on **Respect origin TTL**.
 Keep `netlify-redirect` separate from `main`.
 
-When upgrading Gatsby, review the Yarn resolutions. Remove the CommonJS adapter when Gatsby's query parser
-can use the patched ESM decoder directly. Run `yarn audit` and check that no high or critical advisories return.
+When upgrading Gatsby, review the Yarn resolutions and the adapters in `compat/`. Gatsby 5 uses the older
+query decoder, callback-based glob and file-type APIs. The glob adapter depends on the patched package under
+the alias `glob-modern` to avoid resolving itself. Keep its version in sync with that dependency. Upgrade
+Parcel core, cache and dev server reporter together. Run `yarn audit` and `npm test` after dependency changes.
 
 ## Checks
 

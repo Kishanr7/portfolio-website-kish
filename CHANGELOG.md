@@ -7,6 +7,13 @@ update is a patch.
 
 ## [Unreleased]
 
+## [2.0.11] - 2026-12-15: Patch Gatsby dependencies
+
+### Security
+
+- Updated Parcel core, cache and dev server reporter to 2.16.4, css-what to 8.1.0, glob to 14.0.6 and file-type to 21.3.4.
+- Preserved Gatsby's page discovery and image detection APIs with two small compatibility adapters.
+
 ## [2.0.10] - 2026-12-14: Update résumé and certifications
 
 ### Fixed
@@ -154,7 +161,8 @@ The site as rebuilt around Kishan's own data engineering work in September and O
 `3abe8d0`): intro and career results, experience at Deloitte and Infosys, selected work, skills, contact, an updated
 résumé, a warm light and dark theme, and the old Gatsby service worker retired.
 
-[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.10...HEAD
+[unreleased]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.11...HEAD
+[2.0.11]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.10...v2.0.11
 [2.0.10]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.9...v2.0.10
 [2.0.9]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.8...v2.0.9
 [2.0.8]: https://github.com/Kishanr7/portfolio-website-kish/compare/v2.0.7...v2.0.8

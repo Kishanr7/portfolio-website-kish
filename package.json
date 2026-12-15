@@ -1,7 +1,7 @@
 {
   "name": "kishan-rekhadia-portfolio",
   "description": "Portfolio of Kishan Rekhadia, Senior Consultant in Data Engineering",
-  "version": "2.0.10",
+  "version": "2.0.11",
   "author": "Kishan Rekhadia <kishanrekhadia79@gmail.com>",
   "repository": {
     "type": "git",
@@ -65,7 +65,13 @@
   },
   "resolutions": {
     "@graphql-tools/utils": "12.1.0",
+    "@parcel/cache": "2.16.4",
+    "@parcel/core": "2.16.4",
+    "@parcel/reporter-dev-server": "2.16.4",
     "cookie": "0.7.2",
+    "css-what": "8.1.0",
+    "**/gatsby-core-utils/file-type": "file:compat/file-type",
+    "glob": "file:compat/glob",
     "**/query-string/decode-uri-component": "file:compat/decode-uri-component",
     "immutable": "3.8.4",
     "lodash": "4.18.1",
